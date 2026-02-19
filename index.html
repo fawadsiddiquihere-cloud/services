@@ -1,0 +1,1078 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Fawad Siddiqui - SEO Expert in Lahore, Pakistan. Professional SEO services for all cities across Pakistan including Lahore, Karachi, Islamabad and more.">
+<title>Fawad Siddiqui | SEO Expert Pakistan</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+/* ============================
+   RESET & BASE
+   ============================ */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --blue-lightest: #e8f5ff;
+  --blue-light: #c5e4f8;
+  --blue-mid: #5baad8;
+  --blue-main: #1e7ab8;
+  --blue-dark: #0d5a8f;
+  --blue-darker: #093d61;
+  --text-dark: #0a2540;
+  --text-mid: #1e4d72;
+  --text-light: #4a7fa5;
+  --glass-white: rgba(255,255,255,0.58);
+  --glass-border: rgba(255,255,255,0.80);
+  --glass-card: rgba(255,255,255,0.52);
+  --wa-green: #25d366;
+  --transition: 0.28s cubic-bezier(0.4,0,0.2,1);
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  font-family: 'DM Sans', 'Segoe UI', sans-serif;
+  color: var(--text-dark);
+  background: linear-gradient(140deg, #d6edff 0%, #b5dcf5 25%, #e0f0fc 55%, #c8e5f5 80%, #daf2ff 100%);
+  min-height: 100vh;
+  overflow-x: hidden;
+  position: relative;
+}
+
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  background:
+    radial-gradient(ellipse 65% 55% at 15% 10%, rgba(255,255,255,0.55) 0%, transparent 65%),
+    radial-gradient(ellipse 45% 45% at 85% 85%, rgba(91,170,216,0.20) 0%, transparent 65%),
+    radial-gradient(ellipse 30% 35% at 75% 15%, rgba(200,235,255,0.40) 0%, transparent 60%);
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* ============================
+   TOPBAR
+   ============================ */
+.topbar {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 48px;
+  height: 68px;
+  background: rgba(255,255,255,0.45);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-bottom: 1px solid rgba(255,255,255,0.70);
+}
+
+.logo-wrap { line-height: 1; }
+
+.logo-name {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--text-dark);
+  letter-spacing: 0.01em;
+  display: block;
+}
+
+.logo-tag {
+  font-size: 0.6rem;
+  font-weight: 500;
+  color: var(--text-light);
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  margin-top: 2px;
+  display: block;
+}
+
+.btn-contact {
+  background: var(--blue-main);
+  color: #fff;
+  border: none;
+  border-radius: 50px;
+  padding: 10px 24px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  font-family: 'DM Sans', sans-serif;
+  cursor: pointer;
+  letter-spacing: 0.04em;
+  text-decoration: none;
+  display: inline-block;
+  transition: background var(--transition), transform var(--transition), box-shadow var(--transition);
+  box-shadow: 0 4px 16px rgba(30,122,184,0.22);
+}
+
+.btn-contact:hover {
+  background: var(--blue-dark);
+  transform: translateY(-1px);
+  box-shadow: 0 6px 22px rgba(30,122,184,0.30);
+}
+
+/* ============================
+   SLIDE ENGINE
+   ============================ */
+.slides-viewport {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  overflow: hidden;
+  min-height: 100vh;
+}
+
+.slides-track {
+  display: flex;
+  width: 500%;
+  transition: transform 0.60s cubic-bezier(0.77,0,0.175,1);
+  will-change: transform;
+}
+
+.slide {
+  width: 20%;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 90px 80px 80px;
+  flex-shrink: 0;
+}
+
+/* ============================
+   GLASS CARD
+   ============================ */
+.glass-card {
+  background: var(--glass-card);
+  border: 1px solid var(--glass-border);
+  border-radius: 24px;
+  padding: 52px 60px;
+  max-width: 900px;
+  width: 100%;
+  box-shadow:
+    0 8px 48px rgba(30,90,150,0.09),
+    0 1px 0 rgba(255,255,255,0.80) inset,
+    0 -1px 0 rgba(30,90,150,0.04) inset;
+  backdrop-filter: blur(22px);
+  -webkit-backdrop-filter: blur(22px);
+  position: relative;
+}
+
+.slide-label {
+  font-size: 0.64rem;
+  font-weight: 600;
+  letter-spacing: 0.20em;
+  text-transform: uppercase;
+  color: var(--blue-mid);
+  margin-bottom: 12px;
+  display: block;
+}
+
+.slide-heading {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: clamp(1.8rem, 3.5vw, 2.6rem);
+  font-weight: 700;
+  color: var(--text-dark);
+  line-height: 1.15;
+  margin-bottom: 8px;
+}
+
+.slide-sub {
+  font-size: 0.88rem;
+  color: var(--text-light);
+  line-height: 1.78;
+  margin-bottom: 28px;
+  font-weight: 400;
+  max-width: 600px;
+}
+
+/* ============================
+   SLIDE 1 — HERO
+   ============================ */
+.hero-card {
+  text-align: center;
+}
+
+.hero-card .slide-sub {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.hero-heading {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: clamp(2.2rem, 5vw, 3.8rem);
+  font-weight: 700;
+  color: var(--text-dark);
+  line-height: 1.12;
+  margin-bottom: 10px;
+}
+
+.hero-heading span {
+  color: var(--blue-main);
+  font-style: italic;
+}
+
+.hero-cta {
+  display: flex;
+  gap: 14px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-bottom: 36px;
+}
+
+.btn-primary {
+  background: var(--blue-main);
+  color: #fff;
+  border: none;
+  border-radius: 50px;
+  padding: 14px 32px;
+  font-size: 0.86rem;
+  font-weight: 600;
+  font-family: 'DM Sans', sans-serif;
+  cursor: pointer;
+  letter-spacing: 0.04em;
+  box-shadow: 0 4px 20px rgba(30,122,184,0.28);
+  transition: background var(--transition), transform var(--transition), box-shadow var(--transition);
+  text-decoration: none;
+  display: inline-block;
+}
+
+.btn-primary:hover {
+  background: var(--blue-dark);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 28px rgba(30,122,184,0.35);
+}
+
+.btn-outline {
+  background: transparent;
+  color: var(--blue-main);
+  border: 1.5px solid var(--blue-mid);
+  border-radius: 50px;
+  padding: 13px 30px;
+  font-size: 0.86rem;
+  font-weight: 600;
+  font-family: 'DM Sans', sans-serif;
+  cursor: pointer;
+  letter-spacing: 0.04em;
+  transition: background var(--transition), transform var(--transition);
+  text-decoration: none;
+  display: inline-block;
+}
+
+.btn-outline:hover {
+  background: rgba(91,170,216,0.10);
+  transform: translateY(-2px);
+}
+
+.hero-stats {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0;
+  border-top: 1px solid rgba(91,170,216,0.22);
+  padding-top: 28px;
+  flex-wrap: wrap;
+}
+
+.stat-item {
+  flex: 1;
+  min-width: 90px;
+  text-align: center;
+  padding: 0 16px;
+}
+
+.stat-num {
+  font-family: 'Playfair Display', serif;
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--blue-main);
+  line-height: 1;
+  display: block;
+}
+
+.stat-label {
+  font-size: 0.7rem;
+  color: var(--text-light);
+  margin-top: 4px;
+  letter-spacing: 0.03em;
+  display: block;
+}
+
+.stat-divider {
+  width: 1px;
+  height: 44px;
+  background: rgba(91,170,216,0.28);
+  flex-shrink: 0;
+}
+
+/* ============================
+   SLIDE 2 — SERVICES
+   ============================ */
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+.service-card {
+  background: rgba(255,255,255,0.62);
+  border: 1px solid rgba(255,255,255,0.88);
+  border-radius: 16px;
+  padding: 24px 20px;
+  transition: transform var(--transition), box-shadow var(--transition), background var(--transition);
+}
+
+.service-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 36px rgba(30,90,150,0.10);
+  background: rgba(255,255,255,0.80);
+}
+
+.service-line {
+  width: 28px;
+  height: 3px;
+  background: var(--blue-mid);
+  border-radius: 2px;
+  margin-bottom: 13px;
+}
+
+.service-name {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--text-dark);
+  margin-bottom: 8px;
+}
+
+.service-desc {
+  font-size: 0.75rem;
+  color: var(--text-light);
+  line-height: 1.68;
+}
+
+/* ============================
+   SLIDE 3 — CITIES
+   ============================ */
+.cities-grid {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 9px;
+}
+
+.city-tag {
+  background: rgba(255,255,255,0.62);
+  border: 1px solid rgba(255,255,255,0.88);
+  border-radius: 9px;
+  padding: 11px 8px;
+  font-size: 0.72rem;
+  font-weight: 500;
+  color: var(--text-mid);
+  text-align: center;
+  transition: all var(--transition);
+  cursor: default;
+}
+
+.city-tag:hover {
+  background: rgba(255,255,255,0.88);
+  color: var(--blue-main);
+  border-color: rgba(91,170,216,0.40);
+}
+
+.city-tag.featured {
+  background: var(--blue-main);
+  color: #fff;
+  border-color: var(--blue-main);
+  font-weight: 700;
+}
+
+/* ============================
+   SLIDE 4 — WHY CHOOSE
+   ============================ */
+.why-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 22px;
+}
+
+.why-item {
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+}
+
+.why-num {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.55rem;
+  font-weight: 700;
+  color: var(--blue-light);
+  line-height: 1;
+  min-width: 32px;
+}
+
+.why-title {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--text-dark);
+  margin-bottom: 5px;
+}
+
+.why-desc {
+  font-size: 0.76rem;
+  color: var(--text-light);
+  line-height: 1.68;
+}
+
+/* ============================
+   SLIDE 5 — CONTACT
+   ============================ */
+.contact-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 48px;
+  align-items: start;
+}
+
+.contact-detail {
+  margin-bottom: 20px;
+}
+
+.contact-label {
+  font-size: 0.62rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--blue-mid);
+  margin-bottom: 4px;
+  font-weight: 600;
+  display: block;
+}
+
+.contact-value {
+  font-size: 0.9rem;
+  color: var(--text-dark);
+  font-weight: 500;
+}
+
+.wa-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  background: var(--wa-green);
+  color: #fff;
+  padding: 10px 20px;
+  border-radius: 50px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-decoration: none;
+  margin-top: 8px;
+  transition: transform var(--transition), box-shadow var(--transition);
+  box-shadow: 0 4px 16px rgba(37,211,102,0.28);
+}
+
+.wa-link:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 22px rgba(37,211,102,0.40);
+}
+
+.form-group {
+  margin-bottom: 13px;
+}
+
+.form-control {
+  width: 100%;
+  background: rgba(255,255,255,0.68);
+  border: 1px solid rgba(255,255,255,0.88);
+  border-radius: 11px;
+  padding: 13px 15px;
+  font-size: 0.84rem;
+  font-family: 'DM Sans', sans-serif;
+  color: var(--text-dark);
+  outline: none;
+  transition: border-color var(--transition), background var(--transition), box-shadow var(--transition);
+  display: block;
+}
+
+.form-control::placeholder {
+  color: var(--text-light);
+  opacity: 0.85;
+}
+
+.form-control:focus {
+  border-color: rgba(91,170,216,0.55);
+  background: rgba(255,255,255,0.85);
+  box-shadow: 0 0 0 3px rgba(91,170,216,0.12);
+}
+
+textarea.form-control {
+  height: 88px;
+  resize: none;
+}
+
+.btn-submit {
+  width: 100%;
+  background: var(--blue-main);
+  color: #fff;
+  border: none;
+  border-radius: 11px;
+  padding: 14px;
+  font-size: 0.88rem;
+  font-weight: 600;
+  font-family: 'DM Sans', sans-serif;
+  cursor: pointer;
+  letter-spacing: 0.04em;
+  transition: background var(--transition), transform var(--transition);
+}
+
+.btn-submit:hover {
+  background: var(--blue-dark);
+  transform: translateY(-1px);
+}
+
+/* ============================
+   NAVIGATION ARROWS
+   ============================ */
+.nav-arrow {
+  position: fixed;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 500;
+  width: 52px;
+  height: 52px;
+  background: rgba(255,255,255,0.78);
+  border: 1px solid rgba(255,255,255,0.92);
+  border-radius: 50%;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 24px rgba(30,122,184,0.14);
+  transition: all var(--transition);
+  outline: none;
+}
+
+.nav-arrow:hover {
+  background: rgba(255,255,255,0.95);
+  box-shadow: 0 6px 32px rgba(30,122,184,0.24);
+  transform: translateY(-50%) scale(1.07);
+}
+
+.nav-arrow.left { left: 22px; }
+.nav-arrow.right { right: 22px; }
+.nav-arrow.hidden { opacity: 0; pointer-events: none; }
+
+.nav-arrow svg {
+  width: 20px;
+  height: 20px;
+  stroke: var(--blue-main);
+  stroke-width: 2.3;
+  fill: none;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+/* ============================
+   PAGE DOTS
+   ============================ */
+.page-dots {
+  position: fixed;
+  bottom: 28px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 500;
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  border: none;
+  background: rgba(91,170,216,0.38);
+  cursor: pointer;
+  padding: 0;
+  transition: all 0.32s ease;
+  outline: none;
+}
+
+.dot.active {
+  background: var(--blue-main);
+  width: 24px;
+  border-radius: 4px;
+}
+
+.page-num {
+  position: fixed;
+  bottom: 28px;
+  right: 44px;
+  z-index: 500;
+  font-size: 0.68rem;
+  color: var(--text-light);
+  letter-spacing: 0.10em;
+}
+
+/* ============================
+   WHATSAPP FLOAT
+   ============================ */
+.wa-float {
+  position: fixed;
+  bottom: 28px;
+  right: 28px;
+  z-index: 900;
+  width: 58px;
+  height: 58px;
+  background: var(--wa-green);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  box-shadow: 0 6px 28px rgba(37,211,102,0.45);
+  animation: waPulse 2s ease-in-out 3;
+  transition: transform var(--transition), box-shadow var(--transition);
+}
+
+.wa-float:hover {
+  transform: scale(1.10);
+  box-shadow: 0 8px 36px rgba(37,211,102,0.55);
+}
+
+.wa-float svg {
+  width: 30px;
+  height: 30px;
+}
+
+@keyframes waPulse {
+  0%   { box-shadow: 0 0 0 0 rgba(37,211,102,0.55), 0 6px 28px rgba(37,211,102,0.45); }
+  60%  { box-shadow: 0 0 0 16px rgba(37,211,102,0), 0 6px 28px rgba(37,211,102,0.45); }
+  100% { box-shadow: 0 0 0 0 rgba(37,211,102,0), 0 6px 28px rgba(37,211,102,0.45); }
+}
+
+/* ============================
+   MOBILE RESPONSIVE
+   ============================ */
+
+/* Tablet */
+@media (max-width: 960px) {
+  .slide { padding: 80px 60px 80px; }
+  .glass-card { padding: 40px 36px; }
+  .services-grid { grid-template-columns: repeat(2, 1fr); }
+  .cities-grid { grid-template-columns: repeat(4, 1fr); }
+  .contact-layout { gap: 28px; }
+}
+
+/* Mobile landscape & small tablet */
+@media (max-width: 720px) {
+  .topbar { padding: 0 20px; height: 60px; }
+  .logo-name { font-size: 1rem; }
+  .btn-contact { padding: 8px 16px; font-size: 0.74rem; }
+
+  .slide { padding: 72px 14px 72px; }
+  .glass-card { padding: 26px 20px; border-radius: 18px; }
+
+  .slide-heading { font-size: 1.6rem; }
+  .slide-sub { font-size: 0.8rem; }
+  .hero-heading { font-size: 1.85rem; }
+
+  .services-grid { grid-template-columns: repeat(2, 1fr); gap: 10px; }
+  .service-card { padding: 16px 14px; }
+  .service-name { font-size: 0.8rem; }
+  .service-desc { font-size: 0.68rem; }
+
+  .cities-grid { grid-template-columns: repeat(3, 1fr); gap: 7px; }
+  .city-tag { font-size: 0.65rem; padding: 9px 5px; }
+
+  .why-grid { grid-template-columns: 1fr; gap: 16px; }
+  .why-num { font-size: 1.2rem; }
+  .why-title { font-size: 0.82rem; }
+  .why-desc { font-size: 0.7rem; }
+
+  .contact-layout { grid-template-columns: 1fr; gap: 22px; }
+  .contact-value { font-size: 0.82rem; }
+
+  .nav-arrow { width: 38px; height: 38px; }
+  .nav-arrow.left { left: 6px; }
+  .nav-arrow.right { right: 6px; }
+  .nav-arrow svg { width: 16px; height: 16px; }
+
+  .hero-cta { gap: 10px; }
+  .btn-primary, .btn-outline { padding: 11px 22px; font-size: 0.8rem; }
+
+  .hero-stats { gap: 0; }
+  .stat-num { font-size: 1.5rem; }
+  .stat-label { font-size: 0.62rem; }
+
+  .wa-float { width: 50px; height: 50px; bottom: 68px; right: 14px; }
+  .wa-float svg { width: 26px; height: 26px; }
+
+  .page-num { display: none; }
+}
+
+/* Very small phones */
+@media (max-width: 380px) {
+  .glass-card { padding: 22px 15px; }
+  .hero-heading { font-size: 1.55rem; }
+  .services-grid { grid-template-columns: 1fr; }
+  .cities-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+/* ============================
+   SWIPE VISUAL FEEDBACK
+   ============================ */
+.slides-track.is-dragging {
+  transition: none;
+  cursor: grabbing;
+}
+</style>
+</head>
+<body>
+
+<!-- ========================
+     TOP BAR
+     ======================== -->
+<header class="topbar">
+  <div class="logo-wrap">
+    <span class="logo-name">Fawad Siddiqui</span>
+    <span class="logo-tag">SEO Expert &mdash; Pakistan</span>
+  </div>
+  <a href="#" class="btn-contact" onclick="goTo(4); return false;">Get in Touch</a>
+</header>
+
+<!-- ========================
+     SLIDES
+     ======================== -->
+<div class="slides-viewport">
+  <div class="slides-track" id="track">
+
+    <!-- SLIDE 1: HERO -->
+    <section class="slide">
+      <div class="glass-card hero-card">
+        <span class="slide-label">SEO Specialist &mdash; Lahore, Pakistan</span>
+        <h1 class="hero-heading">Fawad Siddiqui<br><span>Grows Businesses Online</span></h1>
+        <p class="slide-sub" style="max-width:520px;margin:0 auto 28px;">
+          A dedicated SEO professional helping businesses across Pakistan rank higher, reach wider audiences, and generate consistent organic traffic from Google.
+        </p>
+        <div class="hero-cta">
+          <a href="#" class="btn-primary" onclick="goTo(4); return false;">Work With Me</a>
+          <a href="#" class="btn-outline" onclick="goTo(1); return false;">View Services</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat-item">
+            <span class="stat-num">150+</span>
+            <span class="stat-label">Projects Delivered</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item">
+            <span class="stat-num">7+</span>
+            <span class="stat-label">Years Experience</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item">
+            <span class="stat-num">30+</span>
+            <span class="stat-label">Cities Covered</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 2: SERVICES -->
+    <section class="slide">
+      <div class="glass-card">
+        <span class="slide-label">What I Offer</span>
+        <h2 class="slide-heading">Professional SEO Services</h2>
+        <p class="slide-sub">From technical audits to content strategy, I provide end-to-end SEO solutions that deliver measurable results for businesses across Pakistan.</p>
+        <div class="services-grid">
+          <div class="service-card">
+            <div class="service-line"></div>
+            <div class="service-name">Technical SEO Audit</div>
+            <div class="service-desc">In-depth analysis of your website's technical health, crawlability, indexing, and Core Web Vitals performance.</div>
+          </div>
+          <div class="service-card">
+            <div class="service-line"></div>
+            <div class="service-name">Keyword Research</div>
+            <div class="service-desc">Data-driven keyword strategy targeting high-intent terms relevant to your industry and location in Pakistan.</div>
+          </div>
+          <div class="service-card">
+            <div class="service-line"></div>
+            <div class="service-name">On-Page Optimization</div>
+            <div class="service-desc">Comprehensive optimization of meta tags, headings, content structure, and internal linking for maximum visibility.</div>
+          </div>
+          <div class="service-card">
+            <div class="service-line"></div>
+            <div class="service-name">Local SEO</div>
+            <div class="service-desc">Targeted local search optimization for businesses in Lahore and all major cities across Pakistan.</div>
+          </div>
+          <div class="service-card">
+            <div class="service-line"></div>
+            <div class="service-name">Link Building</div>
+            <div class="service-desc">Ethical, high-quality backlink acquisition strategies that strengthen domain authority and improve rankings.</div>
+          </div>
+          <div class="service-card">
+            <div class="service-line"></div>
+            <div class="service-name">Content Strategy</div>
+            <div class="service-desc">SEO-focused content planning and optimization to attract and convert organic traffic consistently.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 3: CITIES -->
+    <section class="slide">
+      <div class="glass-card">
+        <span class="slide-label">Coverage Across Pakistan</span>
+        <h2 class="slide-heading">Serving Every City in Pakistan</h2>
+        <p class="slide-sub">Based in Lahore, I provide SEO services to businesses nationwide. Whether you are a local shop or a nationwide brand, I help you dominate search results in your target city.</p>
+        <div class="cities-grid">
+          <div class="city-tag featured">Lahore</div>
+          <div class="city-tag">Karachi</div>
+          <div class="city-tag">Islamabad</div>
+          <div class="city-tag">Rawalpindi</div>
+          <div class="city-tag">Faisalabad</div>
+          <div class="city-tag">Multan</div>
+          <div class="city-tag">Peshawar</div>
+          <div class="city-tag">Quetta</div>
+          <div class="city-tag">Sialkot</div>
+          <div class="city-tag">Gujranwala</div>
+          <div class="city-tag">Hyderabad</div>
+          <div class="city-tag">Bahawalpur</div>
+          <div class="city-tag">Sargodha</div>
+          <div class="city-tag">Sukkur</div>
+          <div class="city-tag">Larkana</div>
+          <div class="city-tag">Sheikhupura</div>
+          <div class="city-tag">Rahim Yar Khan</div>
+          <div class="city-tag">Jhang</div>
+          <div class="city-tag">Gujrat</div>
+          <div class="city-tag">Mardan</div>
+          <div class="city-tag">Kasur</div>
+          <div class="city-tag">Okara</div>
+          <div class="city-tag">Mingora</div>
+          <div class="city-tag">And More</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 4: WHY CHOOSE -->
+    <section class="slide">
+      <div class="glass-card">
+        <span class="slide-label">Why Work With Me</span>
+        <h2 class="slide-heading">A Results-First Approach to SEO</h2>
+        <p class="slide-sub">I believe SEO is not about shortcuts. It is about building long-term, sustainable visibility through strategy, consistency, and deep understanding of search behavior.</p>
+        <div class="why-grid">
+          <div class="why-item">
+            <div class="why-num">01</div>
+            <div>
+              <div class="why-title">Pakistan Market Expertise</div>
+              <div class="why-desc">Deep knowledge of local search trends, audience behavior, and competitive landscape across Pakistani markets.</div>
+            </div>
+          </div>
+          <div class="why-item">
+            <div class="why-num">02</div>
+            <div>
+              <div class="why-title">Transparent Reporting</div>
+              <div class="why-desc">Clear, honest monthly reports showing exactly what is working, what has improved, and where the next steps lead.</div>
+            </div>
+          </div>
+          <div class="why-item">
+            <div class="why-num">03</div>
+            <div>
+              <div class="why-title">Custom Strategy Per Client</div>
+              <div class="why-desc">No generic packages. Every strategy is tailored to your specific business goals, industry, and target audience.</div>
+            </div>
+          </div>
+          <div class="why-item">
+            <div class="why-num">04</div>
+            <div>
+              <div class="why-title">Proven Track Record</div>
+              <div class="why-desc">Over 150 successful projects across various industries with consistent, measurable improvements in rankings.</div>
+            </div>
+          </div>
+          <div class="why-item">
+            <div class="why-num">05</div>
+            <div>
+              <div class="why-title">White-Hat Techniques Only</div>
+              <div class="why-desc">All work follows Google guidelines to protect your website from penalties and ensure long-term ranking stability.</div>
+            </div>
+          </div>
+          <div class="why-item">
+            <div class="why-num">06</div>
+            <div>
+              <div class="why-title">Dedicated Communication</div>
+              <div class="why-desc">Direct, responsive communication. No account managers in between — you work with me personally, every step.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 5: CONTACT -->
+    <section class="slide">
+      <div class="glass-card">
+        <span class="slide-label">Let's Get Started</span>
+        <h2 class="slide-heading">Contact Fawad Siddiqui</h2>
+        <div class="contact-layout">
+          <div>
+            <div class="contact-detail">
+              <span class="contact-label">Based In</span>
+              <div class="contact-value">Lahore, Pakistan</div>
+            </div>
+            <div class="contact-detail">
+              <span class="contact-label">Email</span>
+              <div class="contact-value">fawad@fawadsiddiqui.com</div>
+            </div>
+            <div class="contact-detail">
+              <span class="contact-label">Phone &amp; WhatsApp</span>
+              <div class="contact-value">+92 326 1236868</div>
+            </div>
+            <div class="contact-detail">
+              <span class="contact-label">Availability</span>
+              <div class="contact-value">Mon to Sat &mdash; 9 AM to 7 PM PKT</div>
+            </div>
+            <div class="contact-detail">
+              <span class="contact-label">Services Available In</span>
+              <div class="contact-value">All Cities Across Pakistan</div>
+            </div>
+            <a href="https://wa.me/923261236868?text=Hello%20Fawad%2C%20I%20am%20interested%20in%20your%20SEO%20services." target="_blank" class="wa-link">
+              <svg viewBox="0 0 24 24" width="17" height="17" fill="white">
+                <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/>
+                <path d="M12 2C6.477 2 2 6.477 2 12c0 1.89.525 3.66 1.438 5.168L2 22l4.978-1.418A9.96 9.96 0 0012 22c5.523 0 10-4.477 10-10S17.523 2 12 2zm0 18a7.946 7.946 0 01-4.053-1.107l-.29-.173-3.008.857.862-3.009-.19-.31A7.944 7.944 0 014 12c0-4.411 3.589-8 8-8s8 3.589 8 8-3.589 8-8 8z"/>
+              </svg>
+              Chat on WhatsApp
+            </a>
+          </div>
+          <div>
+            <div class="form-group">
+              <input type="text" class="form-control" placeholder="Your Name">
+            </div>
+            <div class="form-group">
+              <input type="email" class="form-control" placeholder="Email Address">
+            </div>
+            <div class="form-group">
+              <input type="text" class="form-control" placeholder="Your City">
+            </div>
+            <div class="form-group">
+              <textarea class="form-control" placeholder="Tell me about your business and SEO goals"></textarea>
+            </div>
+            <button class="btn-submit" onclick="handleSubmit()">Send Message</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </div><!-- /track -->
+</div><!-- /viewport -->
+
+<!-- ========================
+     NAV ARROWS
+     ======================== -->
+<button class="nav-arrow left hidden" id="arrowLeft" onclick="prev()" aria-label="Previous">
+  <svg viewBox="0 0 24 24"><polyline points="15 18 9 12 15 6"/></svg>
+</button>
+<button class="nav-arrow right" id="arrowRight" onclick="next()" aria-label="Next">
+  <svg viewBox="0 0 24 24"><polyline points="9 6 15 12 9 18"/></svg>
+</button>
+
+<!-- ========================
+     PAGE DOTS
+     ======================== -->
+<div class="page-dots" id="dots">
+  <button class="dot active" onclick="goTo(0)" aria-label="Page 1"></button>
+  <button class="dot" onclick="goTo(1)" aria-label="Page 2"></button>
+  <button class="dot" onclick="goTo(2)" aria-label="Page 3"></button>
+  <button class="dot" onclick="goTo(3)" aria-label="Page 4"></button>
+  <button class="dot" onclick="goTo(4)" aria-label="Page 5"></button>
+</div>
+
+<div class="page-num" id="pageNum">01 / 05</div>
+
+<!-- ========================
+     WHATSAPP FLOAT
+     ======================== -->
+<a class="wa-float" href="https://wa.me/923261236868?text=Hello%20Fawad%2C%20I%20am%20interested%20in%20your%20SEO%20services." target="_blank" title="Chat on WhatsApp: +92 326 1236868" aria-label="WhatsApp">
+  <svg viewBox="0 0 24 24" fill="white">
+    <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/>
+    <path d="M12 2C6.477 2 2 6.477 2 12c0 1.89.525 3.66 1.438 5.168L2 22l4.978-1.418A9.96 9.96 0 0012 22c5.523 0 10-4.477 10-10S17.523 2 12 2zm0 18a7.946 7.946 0 01-4.053-1.107l-.29-.173-3.008.857.862-3.009-.19-.31A7.944 7.944 0 014 12c0-4.411 3.589-8 8-8s8 3.589 8 8-3.589 8-8 8z"/>
+  </svg>
+</a>
+
+<!-- ========================
+     JAVASCRIPT
+     ======================== -->
+<script>
+  var current = 0;
+  var total = 5;
+  var track = document.getElementById('track');
+  var arrowLeft = document.getElementById('arrowLeft');
+  var arrowRight = document.getElementById('arrowRight');
+  var dots = document.querySelectorAll('.dot');
+  var pageNum = document.getElementById('pageNum');
+
+  function updateUI() {
+    var pct = (100 / total) * current;
+    track.style.transform = 'translateX(-' + pct + '%)';
+    arrowLeft.classList.toggle('hidden', current === 0);
+    arrowRight.classList.toggle('hidden', current === total - 1);
+    dots.forEach(function(d, i) { d.classList.toggle('active', i === current); });
+    pageNum.textContent = pad(current + 1) + ' / ' + pad(total);
+  }
+
+  function pad(n) { return n < 10 ? '0' + n : '' + n; }
+  function next() { if (current < total - 1) { current++; updateUI(); } }
+  function prev() { if (current > 0) { current--; updateUI(); } }
+  function goTo(n) { current = Math.max(0, Math.min(total - 1, n)); updateUI(); }
+
+  /* Keyboard */
+  document.addEventListener('keydown', function(e) {
+    if (e.key === 'ArrowRight') next();
+    if (e.key === 'ArrowLeft') prev();
+  });
+
+  /* Touch / Swipe */
+  var touchStartX = 0;
+  var touchStartY = 0;
+  var isDragging = false;
+
+  document.addEventListener('touchstart', function(e) {
+    touchStartX = e.touches[0].clientX;
+    touchStartY = e.touches[0].clientY;
+  }, { passive: true });
+
+  document.addEventListener('touchend', function(e) {
+    var dx = touchStartX - e.changedTouches[0].clientX;
+    var dy = touchStartY - e.changedTouches[0].clientY;
+    if (Math.abs(dx) > Math.abs(dy) && Math.abs(dx) > 44) {
+      dx > 0 ? next() : prev();
+    }
+  }, { passive: true });
+
+  /* Mouse drag (desktop) */
+  var mouseStartX = 0;
+  document.addEventListener('mousedown', function(e) {
+    mouseStartX = e.clientX;
+    isDragging = false;
+  });
+  document.addEventListener('mousemove', function(e) {
+    if (Math.abs(e.clientX - mouseStartX) > 8) isDragging = true;
+  });
+  document.addEventListener('mouseup', function(e) {
+    if (!isDragging) return;
+    var dx = mouseStartX - e.clientX;
+    if (Math.abs(dx) > 60) { dx > 0 ? next() : prev(); }
+    isDragging = false;
+  });
+
+  /* Form submit */
+  function handleSubmit() {
+    alert('Thank you for your message. Fawad will get back to you shortly.');
+  }
+</script>
+</body>
+</html>
